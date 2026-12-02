@@ -1,3 +1,5 @@
+> **Archived (2026-12).** This fork is no longer used. Its fix for [issue #53](https://github.com/PavelS0/docx_template_dart/issues/53) (commit `a2bc2a59`) is now vendored in the TeleScroll repository under `third_party/docx_template`.
+
 # docx_template_dart
 A Docx template engine
 
